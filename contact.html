@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - JobConnect</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f1f5f9;
+        }
+
+        .contact-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .contact-heading {
+            text-align: center;
+            color: #172554;
+            margin-bottom: 30px;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 25px;
+        }
+
+        .contact-info, .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .contact-info {
+            background: #172554;
+            color: white;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin: 22px 0;
+            line-height: 1.6;
+        }
+
+        .contact-form h2 {
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        .contact-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 13px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact-form button:hover {
+            background: #172554;
+        }
+
+        @media(max-width: 700px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>JobConnect</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+
+        <div class="contact-heading">
+            <h1>Get In Touch</h1>
+            <p>Have questions? We would love to hear from you!</p>
+        </div>
+
+        <div class="contact-content">
+
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+
+                <p>📧 <b>Email:</b><br>
+                support@jobconnect.com</p>
+
+                <p>📞 <b>Phone:</b><br>
+                +91 9876543210</p>
+
+                <p>📍 <b>Address:</b><br>
+                India</p>
+
+                <p>We are always ready to help you with your job search.</p>
+            </div>
+
+            <div class="contact-form">
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <input type="text" placeholder="Your Full Name" required>
+
+                    <input type="email" placeholder="Your Email Address" required>
+
+                    <input type="text" placeholder="Subject" required>
+
+                    <textarea placeholder="Write Your Message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            alert("Your message has been submitted successfully!");
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details - JobConnect</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .details-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .details-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .details-card h1 {
+            color: #172554;
+            margin-bottom: 10px;
+        }
+
+        .company {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        .job-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .info-box {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .details-card h3 {
+            color: #172554;
+            margin-top: 25px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 8px 14px;
+            margin: 6px 5px 0 0;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .details-buttons {
+            margin-top: 30px;
+        }
+
+        .details-buttons a {
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .details-buttons button {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 6px;
+            background: #2563eb;
+            color: white;
+            cursor: pointer;
+        }
+
+        .details-buttons .back-btn {
+            background: #475569;
+        }
+
+        @media(max-width: 600px) {
+            .job-info {
+                grid-template-columns: 1fr;
+            }
+
+            .details-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>JobConnect</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+        </nav>
+    </header>
+
+    <div class="details-container">
+
+        <div class="details-card">
+
+            <h1>Frontend Developer</h1>
+            <p class="company">ABC Technologies | Delhi</p>
+
+            <div class="job-info">
+                <div class="info-box">
+                    <b>Salary</b>
+                    <p>₹20,000 - ₹30,000</p>
+                </div>
+
+                <div class="info-box">
+                    <b>Job Type</b>
+                    <p>Full Time</p>
+                </div>
+
+                <div class="info-box">
+                    <b>Location</b>
+                    <p>Delhi, India</p>
+                </div>
+
+                <div class="info-box">
+                    <b>Experience</b>
+                    <p>Fresher</p>
+                </div>
+            </div>
+
+            <h3>About the Job</h3>
+            <p>
+                We are looking for a creative Frontend Developer
+                who can build attractive, user-friendly and
+                responsive websites.
+            </p>
+
+            <h3>Job Responsibilities</h3>
+            <ul>
+                <li>Develop responsive websites.</li>
+                <li>Write clean HTML, CSS and JavaScript code.</li>
+                <li>Improve website design and user experience.</li>
+                <li>Work with the development team.</li>
+            </ul>
+
+            <h3>Required Skills</h3>
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+            </div>
+
+            <div class="details-buttons">
+                <a href="index.html#applicationForm">
+                    <button>Apply Now</button>
+                </a>
+
+                <a href="index.html#jobs">
+                    <button class="back-btn">Back to Jobs</button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+

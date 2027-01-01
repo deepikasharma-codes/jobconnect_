@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Saved Jobs - JobConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>JobConnect</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+        </nav>
+    </header>
+
+    <section class="jobs">
+        <h2>My Saved Jobs</h2>
+
+        <div id="savedJobsList"></div>
+    </section>
+
+    <script>
+        let savedJobs = JSON.parse(localStorage.getItem("savedJobs")) || [];
+
+        let savedJobsList = document.getElementById("savedJobsList");
+
+        if (savedJobs.length === 0) {
+            savedJobsList.innerHTML = "<p>No saved jobs found.</p>";
+        } else {
+            savedJobs.forEach(function(job, index) {
+    savedJobsList.innerHTML += `
+        <div class="job-card">
+            <h3>${job}</h3>
+            <p>You saved this job.</p>
+
+            <button onclick="removeJob(${index})">
+                Remove Job
+            </button>
+        </div>
+    `;
+});
+
+function removeJob(index) {
+    savedJobs.splice(index, 1);
+
+    localStorage.setItem("savedJobs", JSON.stringify(savedJobs));
+
+    location.reload();
+}
+        }
+    </script>
+
+</body>
+</html>

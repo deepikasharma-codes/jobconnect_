@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobConnect - Find Your Dream Job</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* About Section */
+        #about {
+            padding: 55px 10%;
+            text-align: center;
+            background: #eff6ff;
+        }
+
+        #about h2 {
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #475569;
+        }
+
+        /* Professional Footer */
+        .main-footer {
+            background: #172554;
+            color: white;
+            padding: 45px 10% 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-box h3 {
+            margin-bottom: 15px;
+            color: #93c5fd;
+        }
+
+        .footer-box p {
+            line-height: 1.7;
+            color: #e2e8f0;
+        }
+
+        .footer-box a {
+            display: block;
+            color: #e2e8f0;
+            text-decoration: none;
+            margin: 10px 0;
+        }
+
+        .footer-box a:hover {
+            color: #93c5fd;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #475569;
+            padding-top: 20px;
+            text-align: center;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 700px) {
+            .footer-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <!-- NAVBAR -->
+    <header>
+        <h2>JobConnect</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Find Your Dream Job</h1>
+        <p>Explore thousands of opportunities and build your career with JobConnect.</p>
+
+        <div class="search-box">
+            <input type="text" id="jobSearch"
+                placeholder="Search jobs, skills or location...">
+            <button onclick="searchJobs()">Search</button>
+        </div>
+    </section>
+
+    <!-- JOB CATEGORIES -->
+    <section class="categories">
+        <h2>Explore Job Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category-card" onclick="filterCategory('web')">
+                <h3>💻 Web Development</h3>
+                <p>Frontend and Backend Jobs</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('design')">
+                <h3>🎨 Graphic Designing</h3>
+                <p>Creative Design Jobs</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('data')">
+                <h3>📊 Data Entry</h3>
+                <p>Data Management Jobs</p>
+            </div>
+
+            <div class="category-card" onclick="filterCategory('python')">
+                <h3>🐍 Python Development</h3>
+                <p>Python Programming Jobs</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- JOB LISTINGS -->
+    <section class="jobs" id="jobs">
+        <h2>Latest Job Opportunities</h2>
+
+        <p id="noResults" style="display:none;">
+            No jobs found. Try another search!
+        </p>
+
+        <div id="jobList">
+            Loading jobs...
+        </div>
+    </section>
+
+    <!-- APPLICATION FORM -->
+    <section class="application-form" id="applicationForm">
+        <h2>Job Application Form</h2>
+
+        <form id="applyForm">
+
+            <input type="text"
+                id="applicantName"
+                name="applicantName"
+                placeholder="Enter Full Name"
+                required>
+
+            <input type="email"
+                id="applicantEmail"
+                name="applicantEmail"
+                placeholder="Enter Email"
+                required>
+
+            <input type="text"
+                id="appliedJob"
+                name="appliedJob"
+                placeholder="Job Title"
+                readonly
+                required>
+
+            <textarea
+                id="coverLetter"
+                name="coverLetter"
+                placeholder="Why should we hire you?"
+                required></textarea>
+
+            <button type="submit">Submit Application</button>
+
+            <button type="button" onclick="closeApplication()">
+                Cancel
+            </button>
+
+        </form>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About JobConnect</h2>
+
+        <p>
+            JobConnect is an online job portal that helps job seekers
+            discover career opportunities and connect with potential employers.
+            Our platform makes job searching simple, convenient and accessible.
+            Explore opportunities, save your favourite jobs and take the next
+            step towards building your dream career.
+        </p>
+    </section>
+
+    <!-- PROFESSIONAL FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h3>JobConnect</h3>
+                <p>
+                    Your trusted platform for discovering career
+                    opportunities and building a successful future.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="#jobs">Find Jobs</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="saved-jobs.html">Saved Jobs</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact & Information</h3>
+                <a href="#about">About Us</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="dashboard.html">My Dashboard</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2027 JobConnect. All Rights Reserved.</p>
+            <p>Your Career, Our Priority! ❤️</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - JobConnect</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .admin-form {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .admin-form input,
+        .admin-form select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        .applications-section,
+        .manage-jobs-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .application-card,
+        .admin-job-card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .delete-button,
+        .edit-button,
+        .update-button,
+        .cancel-button {
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .delete-button {
+            background: #dc2626;
+        }
+
+        .edit-button {
+            background: #2563eb;
+        }
+
+        .update-button {
+            background: #15803d;
+        }
+
+        .cancel-button {
+            background: #64748b;
+        }
+
+        .edit-form {
+    display: block;
+    background: #eff6ff;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+        .edit-form input,
+        .edit-form select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        .status-select {
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>JobConnect Admin</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="admin.html">Admin Panel</a>
+    </nav>
+</header>
+
+<!-- ADD NEW JOB -->
+<section class="admin-form">
+    <h2>Add New Job</h2>
+
+    <form id="jobForm">
+        <input type="text" id="title" placeholder="Job Title" required>
+        <input type="text" id="company" placeholder="Company Name" required>
+        <input type="text" id="location" placeholder="Location" required>
+        <input type="text" id="salary" placeholder="Salary" required>
+
+        <select id="jobType" required>
+            <option value="">Select Job Type</option>
+            <option value="Full Time">Full Time</option>
+            <option value="Part Time">Part Time</option>
+            <option value="Remote">Remote</option>
+            <option value="Internship">Internship</option>
+        </select>
+
+        <button type="submit">Add Job</button>
+    </form>
+</section>
+
+<!-- MANAGE JOBS -->
+<section class="manage-jobs-section">
+    <h2>Manage Jobs</h2>
+    <div id="adminJobList">Loading jobs...</div>
+</section>
+
+<!-- VIEW APPLICATIONS -->
+<section class="applications-section">
+    <h2>Job Applications</h2>
+    <div id="applicationList">Loading applications...</div>
+</section>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
